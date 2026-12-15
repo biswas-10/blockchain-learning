@@ -1,3 +1,5 @@
+const chain = require("./chain");
+
 const crypto = require("crypto");
 
 function sha256(text) {
