@@ -7,4 +7,4 @@ function sha256(text) {
 
 console.log(sha256("Hello"));
 console.log(sha256("hello"));
-console.log(sha256("Hello!"));
+console.log(sha256("Hello!!"));
